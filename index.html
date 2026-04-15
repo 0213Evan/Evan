@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>賴期騰 | 個人職涯發展與履歷</title>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #00d2ff;
+            --secondary: #3a7bd5;
+            --dark: #1a1a2e;
+            --light: #f4f4f4;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Noto Sans TC', sans-serif;
+        }
+
+        body {
+            background-color: var(--dark);
+            color: var(--light);
+            line-height: 1.6;
+        }
+
+        nav {
+            position: fixed;
+            width: 100%;
+            background: rgba(26, 26, 46, 0.95);
+            padding: 1rem;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            z-index: 1000;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 0.9rem;
+            transition: 0.3s;
+        }
+
+        nav a:hover { color: var(--primary); }
+
+        section {
+            padding: 80px 20px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .hero {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+        }
+
+        h1 { font-size: 3rem; margin-bottom: 10px; background: linear-gradient(to right, var(--primary), var(--secondary)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+
+        .card {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 30px;
+            border-radius: 15px;
+            margin-bottom: 20px;
+            border: 1px solid rgba(255,255,255,0.1);
+            transition: transform 0.3s;
+        }
+
+        .card:hover { transform: translateY(-5px); }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        h2 { border-left: 5px solid var(--primary); padding-left: 15px; margin-bottom: 30px; }
+
+        @media (max-width: 768px) {
+            h1 { font-size: 2rem; }
+            nav { font-size: 0.8rem; flex-wrap: wrap; }
+        }
+
+        .tag {
+            display: inline-block;
+            background: var(--secondary);
+            padding: 2px 10px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            margin-right: 5px;
+            margin-bottom: 5px;
+        }
+
+        ul { list-style: none; }
+        li { margin-bottom: 10px; position: relative; padding-left: 20px; }
+        li::before { content: "▹"; position: absolute; left: 0; color: var(--primary); }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="#home">首頁</a>
+        <a href="#test">職涯測驗</a>
+        <a href="#job">目標職缺</a>
+        <a href="#resume">自傳履歷</a>
+        <a href="#plan">未來規劃</a>
+    </nav>
+
+    <section id="home" class="hero">
+        <h1>賴期騰 | Lai, Chi-Teng</h1>
+        <p>靜宜大學 資訊管理學系</p>
+        <p>專注於 Web 開發、系統運維與自動化的跨域人才</p>
+    </section>
+
+    <section id="test">
+        <h2>職涯測驗結果</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>UCAN 職業性格：CIR</h3>
+                <p><strong>事務型 (C)、研究型 (I)、實用型 (R)</strong></p>
+                <ul>
+                    <li><strong>事務型：</strong>個性謹慎、做事講求規矩與精確，適合撰寫嚴謹的腳本與監控系統。</li>
+                    <li><strong>研究型：</strong>善於觀察、思考與分析，這對異常排查 (Troubleshooting) 極為重要。</li>
+                    <li><strong>實用型：</strong>喜歡動手操作與技術實作，享受解決實際問題的過程。</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h3>職涯類型興趣</h3>
+                <p>在測驗中，我對<strong>科學、技術、工程、數學 (PR 78)</strong> 以及<strong>資訊科技 (PR 72)</strong> 展現出高度興趣。這顯示我非常適合需要邏輯分析、程式開發與系統基礎設施維護的 MIS/SRE 職位。</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="job">
+        <h2>目標職缺：MIS 程式設計師 (自動化與雲端維運)</h2>
+        <div class="card">
+            <h3>新店區科技公司 - 系統運維與自動化工程師</h3>
+            <p><strong>核心工作內容：</strong></p>
+            <ul>
+                <li>監控線上服務並協助維持運作狀態、進行異常排查。</li>
+                <li>撰寫並維護小型自動化腳本（如 Python）以提升日常作業效率。</li>
+                <li>參與服務部署、CI/CD 流程及雲端資源 (AWS/GCP)、網路設定維護。</li>
+            </ul>
+            <p><strong>必備條件：</strong> Linux 系統操作、熟悉 Python 程式語言、基本 Git 與 CI/CD 流程理解、具備團隊協作經驗。</p>
+            <p><strong>為什麼我適合這份工作？</strong><br>
+            這份工作完美契合我的技能與特質。在技術面，我具備 <strong>Python 與 Web 框架 (Flask)</strong> 的開發經驗，能勝任自動化腳本撰寫；在軟實力方面，我具備 UCAN 的 <strong>CIR (謹慎、研究、實用) 特質</strong>，適合嚴謹的系統監控與異常排查。此外，我曾擔任班級幹部，擁有良好的跨部門溝通能力與積極的學習態度，完全符合職缺對團隊協作的要求。</p>
+        </div>
+    </section>
+
+    <section id="resume">
+        <h2>自傳與履歷</h2>
+        <div class="card">
+            <h3>專業技能</h3>
+            <div>
+                <span class="tag">Python / Flask</span>
+                <span class="tag">HTML5 / CSS3 (RWD)</span>
+                <span class="tag">Git 版本控制</span>
+                <span class="tag">Linux 基礎</span>
+                <span class="tag">日語能力</span>
+            </div>
+        </div>
+        <div class="card">
+            <h3>自傳摘要</h3>
+            <p>我是賴期騰，目前就讀靜宜大學資訊管理學系日間部。我對程式開發與系統運作充滿熱忱，並具備將複雜邏輯轉化為實際應用的能力。在學期間，我獨立開發過<strong>「次方根網頁計算器」</strong>，熟練掌握 Python 及其後端框架 Flask 的運作原理，這讓我具備了撰寫自動化腳本的堅實基礎。另外，我也主導過「雲端牧羊人」企劃案，展現了從無到有的系統性規劃能力。</p>
+            <p>除了技術實作，我曾擔任班級幹部，負責協調師生事務，這培養了我強大的責任心與團隊溝通能力。我相信這份重視「自動化、監控與團隊協作」的 MIS 職位，是我發揮資管專業與 CIR 務實特質的最佳舞台。</p>
+        </div>
+    </section>
+
+    <section id="plan">
+        <h2>未來充實計畫 (針對職缺要求)</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>大三：強化基礎與雲端實務</h3>
+                <p>深入學習 <strong>Linux 系統管理與 Shell Script</strong> 撰寫。參加 AWS 雲端基礎課程 (Cloud Practitioner) 與 Docker 容器化技術的線上研習，補足職缺的「加分條件」。</p>
+            </div>
+            <div class="card">
+                <h3>大四：實戰與語言能力</h3>
+                <p>導入 CI/CD (如 GitHub Actions) 到我的畢業專題中，實踐自動化部署。持續精進英文技術文件閱讀能力，並準備日語檢定，培養跨國技術交流的能力。</p>
+            </div>
+        </div>
+    </section>
+
+    <footer style="text-align: center; padding: 20px; color: #777; font-size: 0.8rem;">
+        © 2026 Lai, Chi-Teng. Built with passion for MIS & Automation.
+    </footer>
+
+</body>
+</html>
